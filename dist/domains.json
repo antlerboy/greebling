@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-12",
   "groups": [
     [
       "main",
@@ -57,7 +57,7 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "Public Service Transformation Academy",
+      "title": "The Public Service Transformation Academy",
       "url": "https://www.publicservicetransformation.org/",
       "purpose": "The Public Service Transformation Academy’s programmes for people who commission or run public services.",
       "group": "main",
@@ -72,7 +72,7 @@
     {
       "title": "Resource Optimisation",
       "url": "https://resource-optimisation.com/",
-      "purpose": "How to see where staff time goes and what service changes would free it up.",
+      "purpose": "Takes you to RedQuadrant’s guide to workload, cost, and capacity.",
       "group": "main",
       "map": true,
       "address": "resource-optimisation.com",
@@ -618,7 +618,7 @@
     {
       "title": "Service Transformation Programme",
       "url": "https://www.publicservicetransformation.org/programmes/service-transformation-programme/",
-      "purpose": "Practical learning delivered by Basis and accredited by PSTA.",
+      "purpose": "Practical learning delivered by Basis and accredited by the PSTA.",
       "group": "learning",
       "stewardRole": "Public Service Transformation Academy",
       "maintenanceStatus": "maintained route",
@@ -638,7 +638,7 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "PSTA news and practice",
+      "title": "The PSTA news and practice",
       "url": "https://www.publicservicetransformation.org/news/",
       "purpose": "Programme news and practical learning notes.",
       "group": "publishing",
@@ -649,9 +649,9 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "PSTA programmes",
+      "title": "The PSTA programmes",
       "url": "https://www.publicservicetransformation.org/programmes/",
-      "purpose": "The Academy’s programme directory.",
+      "purpose": "The PSTA’s programme directory.",
       "group": "learning",
       "stewardRole": "Public Service Transformation Academy",
       "maintenanceStatus": "maintained route",
@@ -795,7 +795,7 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "RQ insights",
+      "title": "RedQuadrant insights",
       "url": "https://redquadrant.com/insights/",
       "purpose": "Practice notes on services, systems, commissioning, and learning.",
       "group": "publishing",
@@ -1104,7 +1104,7 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "RedQuadrant and PSTA reference",
+      "title": "RedQuadrant and the PSTA reference",
       "url": "https://antlerboy.com/library/redquadrant-psta-reference/",
       "purpose": "Explore this collection in the public library.",
       "group": "library",
@@ -1346,7 +1346,7 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "In-house programmes",
+      "title": "Bespoke programmes",
       "url": "https://www.publicservicetransformation.org/in-house/",
       "purpose": "Learning designed for an organisation or partnership.",
       "group": "learning",
@@ -1357,9 +1357,9 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "PSTA community",
+      "title": "The PSTA community",
       "url": "https://www.publicservicetransformation.org/community/",
-      "purpose": "The Academy’s community of programme participants and practitioners.",
+      "purpose": "The PSTA’s community of programme participants and practitioners.",
       "group": "learning",
       "stewardRole": "Public Service Transformation Academy",
       "maintenanceStatus": "maintained route",
@@ -1368,9 +1368,9 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "PSTA partners",
+      "title": "The PSTA partners",
       "url": "https://www.publicservicetransformation.org/partners/",
-      "purpose": "The organisations contributing to PSTA programmes and practice.",
+      "purpose": "The organisations contributing to the PSTA’s programmes and practice.",
       "group": "learning",
       "stewardRole": "Public Service Transformation Academy",
       "maintenanceStatus": "maintained route",
@@ -1379,7 +1379,7 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "PSTA insights",
+      "title": "The PSTA insights",
       "url": "https://www.publicservicetransformation.org/insights/",
       "purpose": "Learning, commissioning, and public-service practice.",
       "group": "publishing",
@@ -1390,7 +1390,7 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "PSTA tools",
+      "title": "The PSTA tools",
       "url": "https://www.publicservicetransformation.org/tools/",
       "purpose": "Practical tools for commissioning and public services.",
       "group": "tools",
@@ -1689,15 +1689,16 @@
       "individualContentReview": "not recorded in this portfolio review"
     },
     {
-      "title": "The Necessary Tangle release 0.22",
+      "title": "The Necessary Tangle archive – release 0.22",
       "url": "https://transduction.systems/updates/0.22/",
-      "purpose": "Changes made in release 0.22 of The Necessary Tangle.",
+      "purpose": "The record of an earlier edition of the atlas.",
       "group": "reference",
       "stewardRole": "Benjamin P Taylor",
       "maintenanceStatus": "maintained route",
       "reviewCadence": "quarterly",
       "nextReview": "2027-02-05",
-      "individualContentReview": "not recorded in this portfolio review"
+      "individualContentReview": "not recorded in this portfolio review",
+      "map": false
     },
     {
       "title": "Systems events submissions",
@@ -2039,6 +2040,116 @@
       "reviewCadence": "quarterly",
       "nextReview": "2027-02-06",
       "individualContentReview": "Public profile and experiment invitation checked 6 November 2026; answer quality has not been evaluated."
+    },
+    {
+      "title": "Prevention and early intervention",
+      "url": "https://redquadrant.com/prevention/",
+      "purpose": "What could the council change before a family needs temporary accommodation?",
+      "group": "consulting",
+      "stewardRole": "RedQuadrant",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
+    },
+    {
+      "title": "RedQuadrant news and reading",
+      "url": "https://redquadrant.com/news/",
+      "purpose": "Recent publications and examples from work with public services.",
+      "group": "publishing",
+      "stewardRole": "RedQuadrant",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
+    },
+    {
+      "title": "Public service practice library",
+      "url": "https://publicservicetransformation.org/community/practice/",
+      "purpose": "Search by the question you face or by topic, from commissioning to service design.",
+      "group": "learning",
+      "stewardRole": "the Public Service Transformation Academy",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
+    },
+    {
+      "title": "Prevention guide and field workbook",
+      "url": "https://publicservicetransformation.org/prevention/",
+      "purpose": "Work through a housing decision and download the six worksheets for your own meeting.",
+      "group": "learning",
+      "stewardRole": "the Public Service Transformation Academy",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
+    },
+    {
+      "title": "Making things change",
+      "url": "https://antlerboy.com/library/making-things-change/",
+      "purpose": "Two illustrated guides for young people, with a map of each edition.",
+      "group": "learning",
+      "stewardRole": "Benjamin P Taylor",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
+    },
+    {
+      "title": "New reading from SysCoI",
+      "url": "https://transduction.systems/library/syscoi/",
+      "purpose": "Follow a discussion back to the book, paper, or recording that started it.",
+      "group": "publishing",
+      "stewardRole": "Benjamin P Taylor",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
+    },
+    {
+      "title": "Can this model answer that question?",
+      "url": "https://transduction.systems/reading/models-and-decisions/",
+      "purpose": "Compare what different models let you infer about the same decision.",
+      "group": "reference",
+      "stewardRole": "Benjamin P Taylor",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
+    },
+    {
+      "title": "The Necessary Tangle version history",
+      "url": "https://transduction.systems/versions/",
+      "purpose": "See what changed in each edition of the atlas.",
+      "group": "reference",
+      "stewardRole": "Benjamin P Taylor",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
+    },
+    {
+      "title": "An adventure in the Tangle",
+      "url": "https://transduction.systems/42/",
+      "purpose": "A text adventure for anyone who remembers the command prompt, or wants to find out what they missed.",
+      "group": "experiments",
+      "stewardRole": "Benjamin P Taylor",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
+    },
+    {
+      "title": "History and diversions",
+      "url": "https://antlerboy.com/library/history/",
+      "purpose": "Benjamin’s early website and other excursions into the past.",
+      "group": "library",
+      "stewardRole": "Benjamin P Taylor",
+      "maintenanceStatus": "maintained route",
+      "reviewCadence": "quarterly",
+      "nextReview": "2027-03-12",
+      "individualContentReview": "2026-12-12"
     }
   ],
   "aliases": [
@@ -2207,7 +2318,7 @@
     "Antlerboy public library systems-methods-practice edition, checked 7 September 2026"
   ],
   "stewardship": {
-    "version": "2026-11-05",
+    "version": "2026-12-12",
     "purpose": "Keep each route useful and its public promises current. Publication status does not establish user adoption or impact.",
     "coreRoles": [
       {
@@ -2223,7 +2334,7 @@
         "stewardRole": "RedQuadrant"
       },
       {
-        "title": "Public Service Transformation Academy",
+        "title": "The Public Service Transformation Academy",
         "url": "https://publicservicetransformation.org/",
         "purpose": "The Public Service Transformation Academy’s programmes for people who commission or run public services.",
         "stewardRole": "the Public Service Transformation Academy"

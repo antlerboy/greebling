@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-05",
+  "version": "2026-12-12",
   "purpose": "Keep each route useful and its public promises current. Publication status does not establish user adoption or impact.",
   "coreRoles": [
     {
@@ -15,7 +15,7 @@
       "stewardRole": "RedQuadrant"
     },
     {
-      "title": "Public Service Transformation Academy",
+      "title": "The Public Service Transformation Academy",
       "url": "https://publicservicetransformation.org/",
       "purpose": "The Public Service Transformation Academy’s programmes for people who commission or run public services.",
       "stewardRole": "the Public Service Transformation Academy"
